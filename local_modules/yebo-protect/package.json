@@ -1,0 +1,40 @@
+{
+  "name": "yebo-protect",
+  "version": "1.0.2",
+  "description": "yebo.protect() \u2014 the single function that puts Yebo before every AI agent action",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "yebo": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "../../node_modules/.bin/tsc",
+    "dev": "../../node_modules/.bin/tsc --watch",
+    "demo": "node dist/demo/run-demo.js",
+    "demo:real": "STRIPE_SECRET_KEY=$STRIPE_SECRET_KEY node dist/demo/run-demo.js"
+  },
+  "dependencies": {
+    "stripe": "17.7.0",
+    "picocolors": "1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.27",
+    "typescript": "5.6.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "yebo",
+    "authorization",
+    "stripe",
+    "ai-agents",
+    "human-in-the-loop"
+  ],
+  "license": "MIT",
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
+    "README.md"
+  ]
+}

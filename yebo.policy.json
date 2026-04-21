@@ -1,0 +1,6 @@
+{
+  "auto_approve_below": 500,
+  "deny_above": 10000,
+  "currency": "USD",
+  "version": "sandbox-v1"
+}

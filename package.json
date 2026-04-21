@@ -1,0 +1,14 @@
+{
+  "name": "yebo-guard-server",
+  "version": "1.0.0",
+  "description": "Yebo agent guard server for BreakTheAgent challenge",
+  "main": "dist/server.js",
+  "scripts": {
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "express": "4.21.2",
+    "yebo-protect": "file:./local_modules/yebo-protect"
+  },
+  "engines": { "node": ">=18.0.0" }
+}
